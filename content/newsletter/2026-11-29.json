@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-29",
+  "subject": "The phone that shows you every word they say",
+  "preheader": "The captions are paid from a federal fund, but there are rules about who can use it.",
+  "featured": {
+    "slug": "captioned-phones-hearing-loss-free-service-guide",
+    "teaser": "How a captioned phone works and who can use one"
+  },
+  "recent": [
+    {
+      "slug": "samsung-easy-mode-vs-big-launcher-android",
+      "teaser": "Bigger buttons on the Android your parent already owns"
+    },
+    {
+      "slug": "motorized-shades-blinds-stiff-hands-high-windows",
+      "teaser": "Opening high windows without cords, wands or stretching"
+    },
+    {
+      "slug": "quad-canes-for-steadier-steps-guide",
+      "teaser": "What a quad cane can and can't do for balance"
+    },
+    {
+      "slug": "cordless-spin-scrubbers-for-tubs-and-tile",
+      "teaser": "Cleaning the tub without kneeling and scrubbing"
+    }
+  ],
+  "poll": {
+    "question": "How do you handle phone calls when you can't hear the other person well?",
+    "options": [
+      "Ask them to repeat",
+      "Use captions or amplifier",
+      "Have family call back or text",
+      "Rarely have trouble"
+    ]
+  }
+}
