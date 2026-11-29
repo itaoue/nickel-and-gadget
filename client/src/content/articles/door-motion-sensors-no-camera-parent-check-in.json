@@ -1,0 +1,146 @@
+{
+  "id": "p-door-motion-sensors-no-camera-parent-check-in",
+  "slug": "door-motion-sensors-no-camera-parent-check-in",
+  "category": "Smart Home",
+  "title": "Door and Motion Sensors for a No-Camera Check-In: What They Do, What They Cost",
+  "subtitle": "Small sensors from SwitchBot and Ring can show that something happened at a parent's home, without a camera, but they cannot tell you whether everything is okay.",
+  "excerpt": "Want a quiet way to know something happened at a parent's home, without putting a camera in her kitchen? Here is how door and motion sensors work, what two makers' kits cost, and what they can't tell you.",
+  "author": "Nickel And Gadget Editors",
+  "authorRole": "Editorial desk",
+  "date": "November 29, 2026",
+  "publishedAt": "2026-11-29T22:50:27+00:00",
+  "readTime": "4 min read",
+  "image": "/uploads/2026/11/door-motion-sensors-no-camera-parent-check-in.jpg",
+  "tags": [
+    "Smart Home",
+    "Aging in Place",
+    "Caregiving",
+    "Sensors"
+  ],
+  "sections": [
+    {
+      "type": "paragraph",
+      "content": "If you live a few towns or a few states away from a parent, you probably know the small worry that creeps in around midday. Did Dad get up? Did Mom open the back door to let the dog out like she always does? A phone call answers it, but you can't call every hour, and nobody wants to feel watched."
+    },
+    {
+      "type": "paragraph",
+      "content": "Door and motion sensors offer a middle path. They are small battery-powered gadgets that notice when a door opens or when someone walks past, then send a note to a phone. They are not cameras. AARP's article on smart homes and aging in place explains that activity sensors can pick up on a pattern, such as a door or chair not used at the usual time, and a caregiver can be alerted when something seems off."
+    },
+    {
+      "type": "heading",
+      "content": "How they work, and what they can't tell you"
+    },
+    {
+      "type": "paragraph",
+      "content": "A door sensor comes in two pieces: one part goes on the door and a small magnet goes on the frame. When the door opens, the pieces separate and the sensor registers it. A motion sensor sits in a room and notices movement within its range."
+    },
+    {
+      "type": "paragraph",
+      "content": "On their own, the sensors just notice. To send an alert to your phone, they need a way to reach the internet. SwitchBot's remote alerts need a SwitchBot Hub, a small add-on device that is sold separately. Ring's newest sensors connect through Amazon Sidewalk, a wireless network Amazon uses for devices like these, or through Z-Wave, a home wireless system that needs a Ring alarm base station."
+    },
+    {
+      "type": "paragraph",
+      "content": "Now the honest part. A sensor shows that something happened, not that a person is okay. No movement can mean a parent is asleep, sitting quietly in a chair, or has fallen. A motion sensor can miss someone who sits still, and a door sensor can't see who opened the door. These are not medical devices and they do not detect falls. If a parent might fall and be unable to call for help, sensors are not a substitute for a medical alert pendant. It is worth talking with your parent's doctor about fall risk and medical alert options."
+    },
+    {
+      "type": "quote",
+      "content": "\"Smart devices aren't meant to replace communication — a phone call, video call or just stopping by.\" — from AARP's article \"How a Smart Home Can Help You or a Loved One Age in Place Right Now\""
+    },
+    {
+      "type": "heading",
+      "content": "What to look for"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The hub or network it needs. SwitchBot's phone alerts require a SwitchBot Hub, which is sold separately, so check its current price on SwitchBot's store. Ring's sensors need Amazon Sidewalk coverage at your parent's address, and Ring says coverage depends on location. Check that first.",
+        "Ongoing fees. The SwitchBot product pages show no monthly fee. Ring says there are no sign-up fees or subscriptions to connect, but a Ring Protect plan is needed to arm and disarm remotely and for optional 24/7 professional monitoring. Plan prices weren't listed on the product pages, so confirm them at checkout.",
+        "Battery life. A long rating means fewer battery changes. The SwitchBot Motion Sensor is rated for up to three years, the Ring Window & Door Sensor for up to three years and the Ring Motion Detector for up to two, depending on how often they trigger. The SwitchBot Contact Sensor page doesn't give a battery rating.",
+        "Easy mounting. The SwitchBot Motion Sensor has a magnetic base for quick installation. Check each product's page for how it mounts.",
+        "Help with setup. In AARP's article, a Home Depot Hubspace tester names setup as buyers' biggest pain point. Ring offers paid professional installation, starting at $129 for the sensor and $129.99 per device for the motion detector, billed separately.",
+        "Warranty and returns. The SwitchBot sensors list a one-year warranty and the Ring sensors a one-year limited warranty. Check the store's return window too."
+      ]
+    },
+    {
+      "type": "products"
+    },
+    {
+      "type": "heading",
+      "content": "Setting it up so it actually helps"
+    },
+    {
+      "type": "paragraph",
+      "content": "Start with a conversation, not a box. Even without a camera, these sensors report a parent's daily comings and goings. Explain what you'd see and why, and only go ahead if they agree. Some people find it comforting; others feel watched, and that matters."
+    },
+    {
+      "type": "paragraph",
+      "content": "Keep it small. One door sensor on the door your parent uses most, plus one motion sensor in the kitchen or hallway, is a simple place to start. Place the motion sensor where they walk, not where they sit."
+    },
+    {
+      "type": "paragraph",
+      "content": "Decide ahead of time who looks at alerts and what they do. If the kitchen sensor is quiet by 10 a.m., does your sister call first? Does a neighbor knock? A sensor nobody checks is just a sticker on the wall. And keep the daily phone call. The sensors are a backup to it, not a replacement."
+    },
+    {
+      "type": "callout",
+      "content": "Before ordering, add up the full cost. For SwitchBot, that means the sensors plus a SwitchBot Hub. For Ring, confirm Amazon Sidewalk works at your parent's address and check what Ring Protect costs if you want remote arming or professional monitoring. Ring's listed prices are Black Friday-period sale prices and may rise afterward, and the SwitchBot Motion Sensor page showed an offer-ending banner, so check current prices on all of them.",
+      "label": "Before You Buy"
+    },
+    {
+      "type": "paragraph",
+      "content": "A couple of small sensors won't replace a visit or a voice on the phone, and they were never meant to. But for some families, a quiet signal that a door opened or someone moved through the hallway is a bit of reassurance between calls. Talk it over together, start simple, and adjust as you go."
+    }
+  ],
+  "products": [
+    {
+      "name": "SwitchBot Contact Sensor",
+      "maker": "SwitchBot",
+      "price": "$16.99 for one; 2-pack $33.98 (list price, November 2026); check current price",
+      "url": "https://us.switch-bot.com/products/contact-sensor",
+      "blurb": "Suits families who want a low-cost door or window alert with no monthly fee shown. It also has a built-in light sensor, and phone alerts require a SwitchBot Hub, sold separately."
+    },
+    {
+      "name": "SwitchBot Motion Sensor",
+      "maker": "SwitchBot",
+      "price": "$19.99 for one; 2-pack $39.98 (list price, November 2026; page showed an offer-ending banner, so check current price)",
+      "url": "https://us.switch-bot.com/products/motion-sensor",
+      "blurb": "A fit for a kitchen or hallway, covering up to 30 feet with a magnetic base and a battery rated for up to three years. Remote movement alerts need a SwitchBot Hub."
+    },
+    {
+      "name": "Ring Window & Door Sensor (Newest Model)",
+      "maker": "Ring",
+      "price": "$19.99 sale price, was $29.99 (November 2026); check current price",
+      "url": "https://ring.com/products/window-door-sensor",
+      "blurb": "Suits homes with Amazon Sidewalk coverage, since Ring says it needs no additional hub for that connection; Z-Wave needs a base station. Runs on two included coin batteries rated for up to three years, and works with Alexa."
+    },
+    {
+      "name": "Ring Motion Detector (Newest Model)",
+      "maker": "Ring",
+      "price": "$24.99 sale price, was $39.99 (November 2026); check current price",
+      "url": "https://ring.com/products/motion-detector",
+      "blurb": "Offers a 30-foot range and two included AA batteries rated for up to two years, and works with Alexa. Remote arming and professional monitoring require a Ring Protect plan."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SwitchBot Contact Sensor product page",
+      "url": "https://us.switch-bot.com/products/contact-sensor"
+    },
+    {
+      "label": "SwitchBot Motion Sensor product page",
+      "url": "https://us.switch-bot.com/products/motion-sensor"
+    },
+    {
+      "label": "Ring Window & Door Sensor product page",
+      "url": "https://ring.com/products/window-door-sensor"
+    },
+    {
+      "label": "Ring Motion Detector product page",
+      "url": "https://ring.com/products/motion-detector"
+    },
+    {
+      "label": "AARP: How a Smart Home Can Help You or a Loved One Age in Place",
+      "url": "https://www.aarp.org/personal-technology/smart-home-age-in-place/"
+    }
+  ],
+  "relatedIds": []
+}
