@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30",
+  "subject": "Check on Mom or Dad without a camera in the house",
+  "preheader": "Small door and motion sensors send a note to your phone, but they have one big limit.",
+  "featured": {
+    "slug": "door-motion-sensors-no-camera-parent-check-in",
+    "teaser": "What door sensors can and can't tell you about Dad"
+  },
+  "recent": [
+    {
+      "slug": "pocket-photo-printers-gift-for-grandparents",
+      "teaser": "Turn grandkid photos into fridge-ready prints"
+    },
+    {
+      "slug": "bed-handles-bed-rails-entrapment-safety-check",
+      "teaser": "The safety check to do before buying a bed rail"
+    },
+    {
+      "slug": "airtag-vs-tile-mate-key-finders-for-parents",
+      "teaser": "Which iPhones work with an AirTag on the key ring"
+    },
+    {
+      "slug": "ipad-video-calls-big-text-simple-setup",
+      "teaser": "How to set up an iPad so video calls stay simple"
+    }
+  ],
+  "poll": {
+    "question": "How do you or your parent let family know all is well each day?",
+    "options": [
+      "We call or text daily",
+      "We check in now and then",
+      "A sensor or device tells them",
+      "We don't have a routine"
+    ]
+  }
+}

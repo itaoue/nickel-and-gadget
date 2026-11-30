@@ -1,0 +1,11 @@
+{
+ "campaign": "2026-11-30",
+ "question": "How do you or your parent let family know all is well each day?",
+ "options": [
+  "We call or text daily",
+  "We check in now and then",
+  "A sensor or device tells them",
+  "We don't have a routine"
+ ],
+ "lead": "door-motion-sensors-no-camera-parent-check-in"
+}
