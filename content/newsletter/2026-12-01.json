@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01",
+  "subject": "The TV setting to try before buying anything for Mom or Dad",
+  "preheader": "Plus how a small base and speaker can bring dialogue closer without a louder room",
+  "featured": {
+    "slug": "tv-listening-devices-for-hard-of-hearing-parents",
+    "teaser": "Why the TV is loud but the words still get lost"
+  },
+  "recent": [
+    {
+      "slug": "battery-and-ratchet-pruners-for-stiff-hands",
+      "teaser": "Two ways to keep pruning roses when shears hurt"
+    },
+    {
+      "slug": "captioned-phones-hearing-loss-free-service-guide",
+      "teaser": "A home phone that shows the caller's words on screen"
+    },
+    {
+      "slug": "samsung-easy-mode-vs-big-launcher-android",
+      "teaser": "Bigger buttons on the Android your parent already owns"
+    },
+    {
+      "slug": "motorized-shades-blinds-stiff-hands-high-windows",
+      "teaser": "Open high windows without cords, wands or stretching"
+    }
+  ],
+  "poll": {
+    "question": "How do you handle TV dialogue that's hard to follow?",
+    "options": [
+      "Turn the volume up",
+      "Use captions",
+      "Use a speaker or headset",
+      "Not sure"
+    ]
+  }
+}
