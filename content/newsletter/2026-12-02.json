@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "subject": "Check on a parent without a camera: what sensors can show",
+  "preheader": "Small door and motion sensors send a note to your phone, but they can't tell you everything",
+  "featured": {
+    "slug": "door-motion-sensors-no-camera-parent-check-in",
+    "teaser": "What door sensors can and can't tell you about Mom"
+  },
+  "recent": [
+    {
+      "slug": "bed-assist-rails-handles-safe-choice",
+      "teaser": "When a bed rail is the wrong choice"
+    },
+    {
+      "slug": "garden-kneeler-seat-stand-up-handles-guide",
+      "teaser": "The garden seat with handles to help you stand back up"
+    },
+    {
+      "slug": "bed-assist-rails-safety-checks-before-buying",
+      "teaser": "The gap checks to do before anyone sleeps by a rail"
+    },
+    {
+      "slug": "pocket-photo-printers-gift-for-grandparents",
+      "teaser": "What a pocket photo printer's paper really costs per print"
+    }
+  ],
+  "poll": {
+    "question": "How do you check in on a parent who lives far away?",
+    "options": [
+      "Daily phone call or text",
+      "Neighbor or friend checks",
+      "A sensor or gadget",
+      "I don't check regularly"
+    ]
+  }
+}
