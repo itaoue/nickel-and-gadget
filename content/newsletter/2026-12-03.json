@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "subject": "A quiet way to know Mom's back door is closed",
+  "preheader": "One sensor type needs extra equipment sold separately. Check before you buy.",
+  "featured": {
+    "slug": "door-window-sensors-quiet-check-in-compared",
+    "teaser": "Door sensors compared: Aqara, SwitchBot and Ring"
+  },
+  "recent": [
+    {
+      "slug": "photo-frames-that-keep-working-without-wifi",
+      "teaser": "Photo frames that keep playing when the Wi-Fi drops"
+    },
+    {
+      "slug": "phone-cases-for-stiff-hands-easier-grip",
+      "teaser": "What to check in a phone case before stiff hands try it"
+    },
+    {
+      "slug": "tv-listening-devices-for-hard-of-hearing-parents",
+      "teaser": "The free TV setting to try before buying a speaker"
+    },
+    {
+      "slug": "battery-and-ratchet-pruners-for-stiff-hands",
+      "teaser": "Battery or ratchet pruners for sore hands"
+    }
+  ],
+  "poll": {
+    "question": "Would you want a door sensor to alert a family member?",
+    "options": [
+      "Yes, I'd welcome it",
+      "Maybe, for certain doors",
+      "No, I'd prefer not",
+      "Not sure"
+    ]
+  }
+}
