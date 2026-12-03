@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "subject": "The heated throw feature to check before you gift one",
+  "preheader": "Timers run 9, 10 or 12 hours, and the right length depends on how your mom naps",
+  "featured": {
+    "slug": "heated-throws-auto-shut-off-buying-guide",
+    "teaser": "How to pick a heated throw that shuts itself off"
+  },
+  "recent": [
+    {
+      "slug": "outdoor-smart-plugs-for-holiday-lights",
+      "teaser": "Switch your holiday lights on and off from your chair"
+    },
+    {
+      "slug": "cordless-electric-kettles-auto-shut-off-guide-2",
+      "teaser": "Two cordless kettles that stop heating on their own"
+    },
+    {
+      "slug": "bed-assist-rails-handles-safe-choice",
+      "teaser": "When a bed rail helps and when it's the wrong choice"
+    },
+    {
+      "slug": "garden-kneeler-seat-stand-up-handles-guide",
+      "teaser": "A garden seat with handles to help you stand back up"
+    }
+  ],
+  "poll": {
+    "question": "How do you keep warm in your chair on chilly evenings?",
+    "options": [
+      "Regular blanket",
+      "Heated throw or blanket",
+      "Turn up the heat",
+      "Sweater or slippers"
+    ]
+  }
+}
