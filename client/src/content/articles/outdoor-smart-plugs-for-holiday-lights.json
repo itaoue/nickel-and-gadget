@@ -1,0 +1,128 @@
+{
+  "id": "p-outdoor-smart-plugs-for-holiday-lights",
+  "slug": "outdoor-smart-plugs-for-holiday-lights",
+  "category": "Smart Home",
+  "title": "Outdoor Smart Plugs for Holiday Lights: Set a Timer From Your Chair",
+  "subtitle": "How an outdoor-rated smart plug can switch your holiday display on and off by schedule, and what to check before you plug in.",
+  "excerpt": "An outdoor smart plug lets your holiday lights come on and go off by themselves, so there is no trip into the cold, or up a ladder, to flip a switch. Here is what to look for and what these plugs cannot do.",
+  "author": "Nickel And Gadget Editors",
+  "authorRole": "Editorial desk",
+  "date": "December 3, 2026",
+  "publishedAt": "2026-12-03T18:25:53+00:00",
+  "readTime": "4 min read",
+  "image": "/uploads/2026/12/outdoor-smart-plugs-for-holiday-lights.jpg",
+  "tags": [
+    "Smart Home",
+    "Holiday Lights",
+    "Smart Plugs",
+    "Outdoor Safety"
+  ],
+  "sections": [
+    {
+      "type": "paragraph",
+      "content": "Holiday lights are a joy to look at and a chore to manage. Every evening someone has to go out and plug them in, and every night someone has to remember to switch them off. If the outlet is behind a bush or the switch is on a porch post, that small job can mean bending, reaching or stepping onto icy ground."
+    },
+    {
+      "type": "paragraph",
+      "content": "Those trips add up. Consumer Reports, in holiday tips shared by KCRA in December 2023, noted that nearly 6,000 people go to emergency rooms each year after falls while putting up holiday decorations. An outdoor smart plug cannot hang the lights for you, but it can take care of the daily on-and-off once they are up."
+    },
+    {
+      "type": "heading",
+      "content": "How an outdoor smart plug works"
+    },
+    {
+      "type": "paragraph",
+      "content": "A smart plug is a small adapter that sits between the outlet and whatever you plug into it. It connects to your home Wi-Fi, and a phone app lets you turn the power on or off, or set a schedule so it happens automatically. Some also work with voice assistants such as Alexa or Google Assistant, so you can say \"turn on the porch lights\" from your armchair. Whether an app is free or has paid extras varies, so check before you buy."
+    },
+    {
+      "type": "quote",
+      "content": "\"The simplest way to control your holiday lights is honestly with a smart plug.\" Dan Wroclawski, Consumer Reports (via KCRA, December 1, 2023)"
+    },
+    {
+      "type": "paragraph",
+      "content": "The key word for outside is \"outdoor-rated.\" Consumer Reports, which tested 15 indoor and outdoor smart plugs, says an outdoor outlet requires an outdoor-rated smart plug. Its guidance on this comes from an article with no publication date that we could confirm, so check current advice and prices before you shop."
+    },
+    {
+      "type": "paragraph",
+      "content": "It is also worth being clear about limits. A smart plug only switches power. It does not make an old light string or a worn extension cord any safer, and it does not watch for problems. If you would rather skip apps and Wi-Fi entirely, a plain mechanical outdoor timer needs no app or Wi-Fi at all, which suits anyone who wants the simplest option."
+    },
+    {
+      "type": "heading",
+      "content": "What to look for"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Outdoor rating: look for the word \"outdoor.\" The Kasa plug below lists an IP64 rating, which the page describes as dust and water-splash protection.",
+        "Sunrise and sunset scheduling: Consumer Reports suggests a Wi-Fi plug with sunrise and sunset automation, so you don't have to program times by hand.",
+        "Number of outlets: the Kasa below has two outlets that can be controlled together or individually, which could let you run two separate displays. Check the plug's maximum load (the Kasa lists 15 A / 1875 W) against what you plan to connect.",
+        "Wi-Fi needs: the Kasa listing calls for 2.4 GHz Wi-Fi, no hub, and a phone for setup. Check the requirements of any plug you consider. If you lack a phone or app account, plan on help from a family member.",
+        "Fees: the Kasa page shows no monthly fee, but we did not confirm whether its app has paid features. Check this for any plug before you buy.",
+        "Returns and warranty: the Kasa listing shows a 2-year default warranty, and Home Depot lists it as returnable within 90 days. A generous return window gives you time to get it working."
+      ]
+    },
+    {
+      "type": "products"
+    },
+    {
+      "type": "paragraph",
+      "content": "For comparison, Consumer Reports lists outdoor models starting at about $18 and names the Amazon Basics outdoor plug at $24 among its picks. We did not verify those product pages, so check current price and availability if you want to compare."
+    },
+    {
+      "type": "heading",
+      "content": "Setting it up and using it well"
+    },
+    {
+      "type": "paragraph",
+      "content": "Do the app setup indoors, at the kitchen table, before the plug goes outside. Once it shows up in the app, carry it out and plug it into the outdoor outlet. Then set a simple routine, such as on at sunset and off at a time you choose, like midnight. Consumer Reports describes this pattern."
+    },
+    {
+      "type": "paragraph",
+      "content": "Before the season starts, look over each light string and cord for cracks, bare wires or crushed spots. Use a single outdoor-rated extension cord of the right thickness rather than linking several cords together, and don't overload the outlet. Consumer Reports also advises unplugging lights before bed or when you leave home. A schedule turns the plug off but does not unplug anything, so it does not fully meet that advice."
+    },
+    {
+      "type": "callout",
+      "content": "As general safety advice, make sure your outdoor outlet is GFCI-protected, a type of outlet built to cut power if something goes wrong. One marketplace listing for a smart plug says it must connect to one. Not sure about yours? Ask an electrician. As a general caution, also keep space heaters and other high-power heating devices off smart plugs.",
+      "label": "Before You Buy"
+    },
+    {
+      "type": "paragraph",
+      "content": "Once the lights are up and the schedule is set, you can enjoy the glow from a warm window, with no extra trips outside each night."
+    }
+  ],
+  "products": [
+    {
+      "name": "Kasa Smart Outdoor Plug, 2 Outlets (KP400)",
+      "maker": "TP-Link (Kasa Smart)",
+      "price": "$34.99 (Home Depot listing, December 2026); check current price",
+      "url": "https://www.homedepot.com/p/Kasa-TP-Link-Kasa-Smart-Home-2-Outlet-Smart-Outdoor-Plug-Black-KP400/311991271",
+      "blurb": "For a porch or yard display: two outlets with an IP64 rating (dust and water-splash protection) you can control together or separately, with app schedules, Alexa or Google Assistant voice control, and no hub needed. Home Depot's spec table lists \"No Remote Access\" while the description mentions control from away, so confirm that with the seller if it matters to you."
+    },
+    {
+      "name": "Eve Energy Smart Plug (Matter), White",
+      "maker": "Eve",
+      "price": "$43.95 (Best Buy listing, December 2026); check current price",
+      "url": "https://www.bestbuy.com/product/eve-energy-smart-plug-matter-white/J3L3KQ4LQ6/sku/6546393",
+      "blurb": "A contrast, not a pick for outdoor lights: Best Buy lists it as indoor use only. It is a single-outlet, 10 A plug that works with Apple Home, SmartThings, Alexa and Nest."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kasa Smart Outdoor Plug KP400, Home Depot",
+      "url": "https://www.homedepot.com/p/Kasa-TP-Link-Kasa-Smart-Home-2-Outlet-Smart-Outdoor-Plug-Black-KP400/311991271"
+    },
+    {
+      "label": "Eve Energy Smart Plug (Matter), Best Buy",
+      "url": "https://www.bestbuy.com/product/eve-energy-smart-plug-matter-white/J3L3KQ4LQ6/sku/6546393"
+    },
+    {
+      "label": "Consumer Reports, Why Smart Plugs Are the Best Outdoor Light Timers and How to Use Them",
+      "url": "https://www.consumerreports.org/"
+    },
+    {
+      "label": "KCRA, Consumer Reports holiday lighting tips (December 1, 2023)",
+      "url": "https://www.kcra.com/"
+    }
+  ],
+  "relatedIds": []
+}
