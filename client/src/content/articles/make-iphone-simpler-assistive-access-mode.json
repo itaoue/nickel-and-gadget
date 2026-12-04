@@ -1,0 +1,142 @@
+{
+  "id": "p-make-iphone-simpler-assistive-access-mode",
+  "slug": "make-iphone-simpler-assistive-access-mode",
+  "category": "Phones & Tablets",
+  "title": "Make an iPhone Simpler With Assistive Access, and Which New iPhone to Buy",
+  "subtitle": "Apple's free Assistive Access mode offers a pared-down version of the iPhone, and here is what to consider if a new phone is needed too.",
+  "excerpt": "Assistive Access is a free iPhone setting that offers a few redesigned apps in a simpler layout. Here is how it works, who it suits, and how the iPhone 17e and iPhone 17 compare if a parent needs a new phone.",
+  "author": "Nickel And Gadget Editors",
+  "authorRole": "Editorial desk",
+  "date": "December 4, 2026",
+  "publishedAt": "2026-12-04T23:24:59+00:00",
+  "readTime": "4 min read",
+  "image": "/uploads/2026/12/make-iphone-simpler-assistive-access-mode.jpg",
+  "tags": [
+    "iPhone",
+    "Accessibility",
+    "Simple Phones",
+    "Setup Help",
+    "Phones & Tablets"
+  ],
+  "sections": [
+    {
+      "type": "paragraph",
+      "content": "A modern iPhone can do a remarkable amount, and that is part of the problem. Rows of small icons, swipes that open the wrong screen, and pop-ups asking for decisions can leave some people afraid to touch the phone at all."
+    },
+    {
+      "type": "paragraph",
+      "content": "Apple builds a free option into the iPhone called Assistive Access. It replaces the usual Home Screen with a simpler layout of a few chosen apps. There is nothing extra to buy and no monthly fee for the feature itself."
+    },
+    {
+      "type": "heading",
+      "content": "How Assistive Access works"
+    },
+    {
+      "type": "paragraph",
+      "content": "Apple describes the mode as designed for people with cognitive disabilities. Apple Support opens its description by calling Assistive Access \"a distinctive iOS experience.\" It is not a general senior setting. Many older adults do perfectly well with larger text, Display Zoom (which makes everything on screen bigger) or a tidier Home Screen. Assistive Access is for someone who needs the phone to be much simpler than that."
+    },
+    {
+      "type": "paragraph",
+      "content": "A family member can set it up. You choose a layout: Rows, which shows a readable list, or Grid, which uses bigger icons and leans on pictures. Then you pick the apps. Calls, Camera, Messages, Music, Photos, Magnifier and Apple TV are optimized for the mode. Other apps can be added, but they aren't redesigned, so they open in their normal, busier form."
+    },
+    {
+      "type": "paragraph",
+      "content": "There are trade-offs. Wi-Fi and Bluetooth can't be changed while the mode is on, and some status icons, such as network, Bluetooth, Focus and Location, are hidden. Changing most settings or adding apps means leaving the mode first, which requires a passcode. The feature needs iOS 17 or later, so an iPhone that can't run that software won't have it; larger text and zoom are still available."
+    },
+    {
+      "type": "paragraph",
+      "content": "Be clear about what it cannot do. It is not a fall detector, a medical alert or an emergency service. Its emergency shortcut only reaches the local emergency number. If an iPhone still feels overwhelming even in this mode, a dedicated simple phone may be a better fit."
+    },
+    {
+      "type": "heading",
+      "content": "What to look for"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check the current iPhone first. If it runs iOS 17 or later, you may not need a new phone at all.",
+        "Buy unlocked if you can. Financing through AT&T, T-Mobile or Verizon locks the phone to that carrier until it is paid off.",
+        "Read carrier deal terms. Carrier offers use 36-month payment plans with bill credits, and AT&T's terms say the credits stop if service is cancelled, with the remaining phone balance due.",
+        "Be cautious with Apple Upgrade. It is a lease with a substantial charge for ending early, so read the terms before signing up.",
+        "Budget for a cellular plan. The phone price does not include service from a carrier or other provider.",
+        "Know about eSIM. U.S. models of the iPhone 17e activate with eSIM only, meaning a digital SIM rather than a small plastic card.",
+        "Use free setup help. Apple Personal Setup offers a free one-on-one online session with a Specialist."
+      ]
+    },
+    {
+      "type": "products"
+    },
+    {
+      "type": "heading",
+      "content": "Setting it up well"
+    },
+    {
+      "type": "paragraph",
+      "content": "To start, open Settings, tap Accessibility, then Assistive Access, then Set Up Assistive Access. Check that the Apple Account shown belongs to the person who will use the phone. A family member can do the setup."
+    },
+    {
+      "type": "paragraph",
+      "content": "Keep the app list short at first. Starting with Calls, Messages, Photos and Camera is one way to keep the screen calm. Since adding apps later means exiting the mode and entering the passcode, plan on doing that together."
+    },
+    {
+      "type": "paragraph",
+      "content": "Next, set an Assistive Access passcode and write it somewhere safe. To leave the mode, you triple-click the side button on Face ID models, or use the Home button on Home button models, tap Exit and enter the passcode. A triple-click also lets you make an emergency call without the passcode."
+    },
+    {
+      "type": "callout",
+      "content": "During setup, create a recovery Apple Account. Without one, a forgotten Assistive Access passcode means resetting the whole iPhone. Also have your parent practice the triple-click a few times. It takes fine finger control, which may be hard for stiff hands, so test it before anyone relies on it.",
+      "label": "Setup Tip"
+    },
+    {
+      "type": "paragraph",
+      "content": "A few other spots are worth a look. AARP suggests checking the Hearing, Physical/Dexterity and Vision sections of Accessibility settings, and mentions hearing aid compatibility settings. That AARP guide is undated, so settings may look a little different on your phone. If hearing or vision is the bigger struggle, an audiologist or eye doctor is a good person to ask."
+    },
+    {
+      "type": "paragraph",
+      "content": "A simpler phone often comes down to fewer choices, not a different device. If the iPhone your parent already has runs iOS 17 or later, Assistive Access may be worth trying first, and that is just our suggestion, not Apple's. If a new phone does make sense, a patient setup afternoon goes a long way."
+    }
+  ],
+  "products": [
+    {
+      "name": "iPhone 17e",
+      "maker": "Apple",
+      "price": "$699 for 256GB unlocked; $899 for 512GB unlocked (Apple list price, December 2026). Check current price.",
+      "url": "https://www.apple.com/shop/buy-iphone/iphone-17e/6.1-inch-display-256gb-black-unlocked",
+      "blurb": "A 6.1-inch display, free Apple Personal Setup help, and colors in black, white and soft pink. U.S. models use eSIM only. Carrier versions are listed on the same page, but it shows no separate monthly price for them."
+    },
+    {
+      "name": "iPhone 17",
+      "maker": "Apple",
+      "price": "Buy from $899 (Apple store page, December 2026). Check current price.",
+      "url": "https://www.apple.com/shop/buy-iphone",
+      "blurb": "A step up in price with a slightly larger 6.3-inch size, for families who want a bit more screen. These details come only from Apple's store hub listing, and we did not check the iPhone 17 product page, so confirm the specs there before buying."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Store: iPhone 17e (unlocked, 256GB)",
+      "url": "https://www.apple.com/shop/buy-iphone/iphone-17e/6.1-inch-display-256gb-black-unlocked"
+    },
+    {
+      "label": "Apple Store: Buy iPhone",
+      "url": "https://www.apple.com/shop/buy-iphone"
+    },
+    {
+      "label": "Apple Support: Set up Assistive Access on iPhone",
+      "url": "https://support.apple.com/guide/assistive-access-iphone/set-up-assistive-access-devcd5016d31/ios"
+    },
+    {
+      "label": "Apple Support: Enter and exit Assistive Access on iPhone",
+      "url": "https://support.apple.com/guide/assistive-access-iphone/enter-and-exit-assistive-access-devdedddc678/ios"
+    },
+    {
+      "label": "Apple Newsroom: Apple introduces iPhone 17e",
+      "url": "https://www.apple.com/newsroom/2026/03/apple-introduces-iphone-17e/"
+    },
+    {
+      "label": "AARP: Smartphone guide for older adults",
+      "url": "https://www.aarp.org/personal-technology/smartphone-guide-for-older-adults/"
+    }
+  ],
+  "relatedIds": []
+}
