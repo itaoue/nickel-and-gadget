@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "subject": "The photo frame that keeps showing family when Wi-Fi drops",
+  "preheader": "No monthly fee, and one popular style goes blank without a connection",
+  "featured": {
+    "slug": "photo-frames-that-keep-working-without-wifi",
+    "teaser": "Why some photo frames go dark when the Wi-Fi drops"
+  },
+  "recent": [
+    {
+      "slug": "heated-throw-blanket-gift-guide-safety",
+      "teaser": "The safety checks to make before gifting a heated throw"
+    },
+    {
+      "slug": "make-iphone-simpler-assistive-access-mode",
+      "teaser": "The free iPhone mode that strips the screen down to basics"
+    },
+    {
+      "slug": "upper-arm-blood-pressure-monitors-omron-compared",
+      "teaser": "What you get for the extra money on a home BP monitor"
+    },
+    {
+      "slug": "door-window-sensors-quiet-check-in-compared",
+      "teaser": "A quiet way to check in on Mom without a camera"
+    }
+  ],
+  "poll": {
+    "question": "What would you want most from a digital photo frame?",
+    "options": [
+      "Photos keep showing without Wi-Fi",
+      "Family can send new photos",
+      "Easy setup with no fees",
+      "Not sure"
+    ]
+  }
+}
