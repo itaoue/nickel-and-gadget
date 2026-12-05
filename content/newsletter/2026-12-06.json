@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "subject": "The walker with a seat that one rule keeps safe",
+  "preheader": "What the fit numbers mean, plus the one thing a rolling walker can't do for you",
+  "featured": {
+    "slug": "rollator-walkers-with-seat-and-brakes-guide",
+    "teaser": "What a rollator can and can't do for your balance"
+  },
+  "recent": [
+    {
+      "slug": "gear-assist-pruners-for-stiff-tired-hands",
+      "teaser": "Pruners that cut with less squeeze, and the trade-off"
+    },
+    {
+      "slug": "reading-lamps-for-tired-eyes-low-vision",
+      "teaser": "What a good reading lamp can and can't fix"
+    },
+    {
+      "slug": "heated-throws-auto-shut-off-buying-guide",
+      "teaser": "Picking a heated throw that shuts itself off"
+    },
+    {
+      "slug": "outdoor-smart-plugs-for-holiday-lights",
+      "teaser": "Turn the holiday lights on from your armchair"
+    }
+  ],
+  "poll": {
+    "question": "When you head out on errands, what helps you most with steadiness?",
+    "options": [
+      "A cane",
+      "A walker or rollator",
+      "Holding someone's arm",
+      "I don't use any help"
+    ]
+  }
+}
