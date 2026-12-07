@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-07",
+  "subject": "Is the $449 iPad enough for Mom's video calls?",
+  "preheader": "A $300 price gap separates two Apple tablets. Here is what you get for it.",
+  "featured": {
+    "slug": "which-ipad-for-parent-video-calls",
+    "teaser": "Basic iPad or iPad Air for a parent's video calls"
+  },
+  "recent": [
+    {
+      "slug": "flashing-doorbell-alerts-for-hearing-loss",
+      "teaser": "What a flashing doorbell can and can't do"
+    },
+    {
+      "slug": "heated-throw-gift-auto-shutoff-safety-guide",
+      "teaser": "Why a heated throw's auto shut-off is just a timer"
+    },
+    {
+      "slug": "heated-throw-blanket-gift-guide-safety",
+      "teaser": "Two Sunbeam heated throws and the recall check first"
+    },
+    {
+      "slug": "make-iphone-simpler-assistive-access-mode",
+      "teaser": "The free iPhone mode that strips the screen down"
+    }
+  ],
+  "poll": {
+    "question": "How do you usually join video calls with family?",
+    "options": [
+      "On my phone",
+      "On a tablet",
+      "On a computer",
+      "I don't video call"
+    ]
+  }
+}
