@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "subject": "The heated throw feature for when you doze off in your chair",
+  "preheader": "A shut-off timer helps, but it has limits. Here is what it can and can't do.",
+  "featured": {
+    "slug": "heated-throw-blankets-auto-shut-off-guide",
+    "teaser": "What a heated throw's auto shut-off timer can't do"
+  },
+  "recent": [
+    {
+      "slug": "jar-openers-for-stiff-hands-electric-vs-manual",
+      "teaser": "One-press or manual twist: which jar opener fits you"
+    },
+    {
+      "slug": "rollator-walkers-with-seat-and-brakes-guide",
+      "teaser": "What a rollator seat is for, and what it isn't"
+    },
+    {
+      "slug": "gear-assist-pruners-for-stiff-tired-hands",
+      "teaser": "Pruners that cut with less squeeze from tired hands"
+    },
+    {
+      "slug": "reading-lamps-for-tired-eyes-low-vision",
+      "teaser": "What a good reading lamp can and can't do for your eyes"
+    }
+  ],
+  "poll": {
+    "question": "How do you stay warm in your favorite chair on chilly evenings?",
+    "options": [
+      "Heated throw or blanket",
+      "Turn up the thermostat",
+      "Sweater or layers",
+      "Space heater"
+    ]
+  }
+}
