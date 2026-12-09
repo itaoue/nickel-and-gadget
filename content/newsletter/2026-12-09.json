@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "subject": "Would your smoke alarm's beep actually wake you?",
+  "preheader": "Some add-ons shake the bed or flash a bright light when your current alarms sound.",
+  "featured": {
+    "slug": "bed-shakers-strobe-alerts-smoke-alarms-hearing-loss",
+    "teaser": "Add-ons that shake the bed when your smoke alarm sounds"
+  },
+  "recent": [
+    {
+      "slug": "jitterbug-flip2-flip3-flip-phones-plans",
+      "teaser": "The monthly bill behind a big-button flip phone"
+    },
+    {
+      "slug": "amplified-home-phones-for-hearing-loss-guide",
+      "teaser": "When captions beat volume on a home phone"
+    },
+    {
+      "slug": "which-ipad-for-parent-video-calls",
+      "teaser": "Is the $449 iPad enough, or is the Air worth $300 more"
+    },
+    {
+      "slug": "flashing-doorbell-alerts-for-hearing-loss",
+      "teaser": "Flashing doorbells and what a light can't do"
+    }
+  ],
+  "poll": {
+    "question": "How would you know if your smoke alarm went off while you slept?",
+    "options": [
+      "I'd hear the beep",
+      "Flashing light or bed shaker",
+      "Someone else would tell me",
+      "Not sure"
+    ]
+  }
+}
