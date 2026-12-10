@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "subject": "The heated throw feature that helps if you doze off",
+  "preheader": "A 4-hour timer sounds simple, but here is what it can't do",
+  "featured": {
+    "slug": "heated-throw-blankets-auto-shut-off-guide",
+    "teaser": "What an auto shut-off timer can and can't do"
+  },
+  "recent": [
+    {
+      "slug": "heated-throws-for-parents-safety-checks",
+      "teaser": "Safety checks to make before gifting a heated throw"
+    },
+    {
+      "slug": "easy-grip-jar-openers-for-stiff-hands",
+      "teaser": "How to tell if a twist opener fits your hands"
+    },
+    {
+      "slug": "door-sensors-gentle-daily-check-in-parent",
+      "teaser": "A daily check-in with no camera and no microphone"
+    },
+    {
+      "slug": "jar-openers-for-stiff-hands-electric-vs-manual",
+      "teaser": "One-press or manual twist: which jar opener fits"
+    }
+  ],
+  "poll": {
+    "question": "How do you stay warm in your chair on chilly evenings?",
+    "options": [
+      "Heated throw or blanket",
+      "Turn up the thermostat",
+      "Sweater or regular blanket",
+      "Space heater"
+    ]
+  }
+}
