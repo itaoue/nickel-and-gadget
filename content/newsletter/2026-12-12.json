@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "subject": "The phone price is only half the Jitterbug story",
+  "preheader": "Lively's Flip3 and Smart5 each come with monthly charges worth asking about first.",
+  "featured": {
+    "slug": "jitterbug-flip3-vs-smart5-phones-fees",
+    "teaser": "Jitterbug Flip3 or Smart5: what each really costs"
+  },
+  "recent": [
+    {
+      "slug": "bluetooth-trackers-for-keys-wallets-glasses",
+      "teaser": "Find lost keys and glasses with the right tag"
+    },
+    {
+      "slug": "electric-can-openers-for-arthritic-hands",
+      "teaser": "Can openers that spare stiff, aching hands"
+    },
+    {
+      "slug": "heated-throws-timer-recall-check-guide",
+      "teaser": "Two quick checks before gifting a heated throw"
+    },
+    {
+      "slug": "jitterbug-flip2-flip3-flip-phones-plans",
+      "teaser": "Big-button flip phones and the plans behind them"
+    }
+  ],
+  "poll": {
+    "question": "Which kind of phone do you prefer for everyday use?",
+    "options": [
+      "Flip phone",
+      "Touchscreen smartphone",
+      "Whatever my family picks",
+      "Not sure"
+    ]
+  }
+}
