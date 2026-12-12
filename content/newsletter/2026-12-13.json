@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "subject": "Check on Mom from your phone, with no monthly bill?",
+  "preheader": "Only two of these three indoor cameras can record for free to a memory card.",
+  "featured": {
+    "slug": "indoor-cameras-check-on-parent-no-monthly-fee",
+    "teaser": "Which indoor cameras record without a monthly plan"
+  },
+  "recent": [
+    {
+      "slug": "jitterbug-flip-or-smart-easy-phone-fees",
+      "teaser": "Easy phone choices and the monthly fees to check first"
+    },
+    {
+      "slug": "captioned-phones-for-parents-with-hearing-loss",
+      "teaser": "How a captioned phone shows a caller's words as text"
+    },
+    {
+      "slug": "heated-throws-for-parents-safety-checks",
+      "teaser": "Safety checks to make before gifting a heated throw"
+    },
+    {
+      "slug": "easy-grip-jar-openers-for-stiff-hands",
+      "teaser": "A battery-free tool for stubborn jar lids"
+    }
+  ],
+  "poll": {
+    "question": "How do you check in on an older parent who lives alone?",
+    "options": [
+      "Phone calls only",
+      "Visit in person often",
+      "Use a camera or app",
+      "Not sure yet"
+    ]
+  }
+}
