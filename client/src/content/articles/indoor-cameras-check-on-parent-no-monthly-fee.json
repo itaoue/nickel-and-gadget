@@ -1,0 +1,146 @@
+{
+  "id": "p-indoor-cameras-check-on-parent-no-monthly-fee",
+  "slug": "indoor-cameras-check-on-parent-no-monthly-fee",
+  "category": "Smart Home",
+  "title": "Indoor Cameras for Checking on a Parent: Three Options and What Each Really Costs",
+  "subtitle": "Three indoor cameras, one with free local recording and two with limited free options, plus what each costs and how to set one up with your parent's privacy in mind.",
+  "excerpt": "An indoor camera can let you look in on a parent from your phone. Here are three options, which ones can record to a memory card for free, what the paid plans cost, and the privacy steps that matter most.",
+  "author": "Nickel And Gadget Editors",
+  "authorRole": "Editorial desk",
+  "date": "December 12, 2026",
+  "publishedAt": "2026-12-12T08:19:51+00:00",
+  "readTime": "3 min read",
+  "image": "/uploads/2026/12/indoor-cameras-check-on-parent-no-monthly-fee.jpg",
+  "tags": [
+    "Indoor Cameras",
+    "Smart Home",
+    "Caregiving",
+    "Privacy",
+    "No Monthly Fee"
+  ],
+  "sections": [
+    {
+      "type": "paragraph",
+      "content": "When a parent lives alone, the small worries add up. Did she get up this morning? Is the back door shut? A phone call answers some of that, but not always at the moment you are wondering."
+    },
+    {
+      "type": "paragraph",
+      "content": "An indoor camera lets you look in from your phone, and some let you talk through them too. Many people assume these cameras always come with another monthly bill. Not all do. Of the three below, only the Wyze and the Eufy can record for free to a memory card inside the camera. The Google Nest has no memory card slot, so it keeps only short previews for free and needs a paid plan for more."
+    },
+    {
+      "type": "heading",
+      "content": "How these cameras work"
+    },
+    {
+      "type": "paragraph",
+      "content": "An indoor camera plugs into the wall, joins the home's Wi-Fi and sends video to an app on your phone. You can watch live, get an alert when it sees motion, and look back at saved clips."
+    },
+    {
+      "type": "paragraph",
+      "content": "Where those clips are kept is what decides the cost. Some cameras take a microSD card, a memory card about the size of a fingernail, and record to it without a plan. Others send video to the cloud, meaning the company's computers online, and charge a monthly plan to keep much history. WCVB, reporting on Consumer Reports' findings about doorbell cameras, says that when footage goes to the cloud without a subscription, it is usually deleted after a short time."
+    },
+    {
+      "type": "quote",
+      "content": "\"If I were to do this all over again, I absolutely would go with cameras that use local storage.\" — Dan Wroclawski, Consumer Reports, speaking to WISN"
+    },
+    {
+      "type": "paragraph",
+      "content": "Local storage has weak spots. The recording depends on the card, so use one rated for security cameras, as Consumer Reports advises. And if the video lives on a card inside the camera, a thief who takes the camera takes the recording too."
+    },
+    {
+      "type": "heading",
+      "content": "What to look for"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Free recording: look for a microSD slot and recording that works without a plan. The product pages we reviewed do not say whether a card is included with the Wyze or the Eufy, so plan on buying one separately and confirm before you order.",
+        "Plan prices, if you want one: cloud backup is optional on some cameras, but monthly fees add up across several cameras.",
+        "Night vision: clear low-light video is useful for a camera that watches a room around the clock.",
+        "Two-way audio: handy for a quick \"Morning, Mom,\" but agree ahead of time on when you will use it.",
+        "Privacy features: two-step verification (a code sent to your phone when you sign in) and encrypted video. Consumer Reports also says a privacy shutter or privacy mode lets you switch a camera off. Of these three, only the Nest's page confirms a green light that shows when it is streaming.",
+        "Indoor or outdoor: the Eufy and the Nest are indoor only. The Wyze is listed as weather resistant, but this article is about using it inside.",
+        "Setup: each brand uses its own app and account, and Wi-Fi and app setup can be hard for some people. Think about who will handle setup and future troubleshooting.",
+        "Number of cameras: a second Eufy or Nest adds $59.99 to $129.99 each, plus any plan."
+      ]
+    },
+    {
+      "type": "products"
+    },
+    {
+      "type": "heading",
+      "content": "Setting it up so everyone is comfortable"
+    },
+    {
+      "type": "paragraph",
+      "content": "Start with a conversation, not an install. Ask your parent what they are comfortable with, and decide together where the camera goes and when two-way audio will be used. Keep cameras out of bedrooms and bathrooms; Consumer Reports also suggests keeping them out of very private areas."
+    },
+    {
+      "type": "paragraph",
+      "content": "Next, lock down the account. Consumer Reports' advice is simple: \"Make sure you set up your own unique username and difficult-to-guess password.\" Turn on two-factor authentication if the app offers it. Consumer Reports' own testing found weak data privacy across many brands, so these steps are worth doing."
+    },
+    {
+      "type": "paragraph",
+      "content": "If the camera records to a card, make sure the card is in and recording. Finally, turn alerts down to a level you can live with, so you do not start ignoring them."
+    },
+    {
+      "type": "callout",
+      "content": "A camera does not detect falls and cannot call for help. It only helps if someone is looking at the app. If your parent needs help reached at the press of a button, look at a monitored medical alert system as well. In an emergency, call 911. Also note the Nest needs the Google Home app and a Google account.",
+      "label": "Good to Know"
+    },
+    {
+      "type": "paragraph",
+      "content": "Used with care and with your parent's agreement, an indoor camera can turn a nagging worry into a quick glance. Start with one camera in a shared room, keep the settings simple, and add more only if it truly helps."
+    }
+  ],
+  "products": [
+    {
+      "name": "Wyze Cam v4",
+      "maker": "Wyze Labs, Inc.",
+      "price": "$29.98 sale price (regular $44.98), December 2026; the sale may not last, so check current price and availability, as some colors showed unavailable",
+      "url": "https://www.wyze.com/products/wyze-cam?bundle=1&lid=j7f72fvrah25",
+      "blurb": "A low-cost option for families on a budget, with 2.5K video, color night vision and 24/7 recording to a microSD card without a plan. The microSD card price was not listed and the page does not say a card is included, so expect to buy one. Cloud event features need the paid Cam Plus plan (check current price)."
+    },
+    {
+      "name": "Eufy Indoor Cam E220",
+      "maker": "Anker eufy",
+      "price": "$59.99 (December 2026)",
+      "url": "https://www.eufy.com/products/t8410121",
+      "blurb": "Suits families who want to look around a whole room, since it pans and tilts 360 degrees and can follow movement, with two-way audio and local recording to a microSD card with no subscription. The page does not say whether a card is included, so you may need to buy one. The optional eufy Plus cloud plan is $15 a month or $135 a year; indoor use only."
+    },
+    {
+      "name": "Google Nest Cam Indoor (wired, 3rd gen)",
+      "maker": "Google",
+      "price": "$129.99 (December 2026)",
+      "url": "https://store.google.com/us/product/nest_cam_indoor_wired_3rd_gen?hl=en-US",
+      "blurb": "A fit for households already using Google, with a wide 152-degree view, encrypted video, two-step verification and a green light that shows when it is streaming. It needs the Google Home app and a Google account. Without a plan it keeps only 6 hours of short event previews; Google Home Premium is sold separately from $10 a month or $100 a year (one month is included at purchase), and 24/7 history needs a wired setup plus a separately sold power cable."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wyze Cam v4 product page",
+      "url": "https://www.wyze.com/products/wyze-cam?bundle=1&lid=j7f72fvrah25"
+    },
+    {
+      "label": "Eufy Indoor Cam E220 product page",
+      "url": "https://www.eufy.com/products/t8410121"
+    },
+    {
+      "label": "Google Nest Cam Indoor (wired, 3rd gen) product page",
+      "url": "https://store.google.com/us/product/nest_cam_indoor_wired_3rd_gen?hl=en-US"
+    },
+    {
+      "label": "Consumer Reports: Home Security Camera Buying Guide",
+      "url": "https://www.consumerreports.org/home-garden/home-security-cameras/buying-guide/"
+    },
+    {
+      "label": "Consumer Reports: Best Nanny Cams",
+      "url": "https://www.consumerreports.org/home-garden/home-security-cameras/best-nanny-cams-of-the-year-a2118889574/"
+    },
+    {
+      "label": "WISN: Consumer Reports on where doorbell camera video lives",
+      "url": "https://www.wisn.com/article/consumer-reports-where-does-your-doorbell-camera-video-live/70986037"
+    }
+  ],
+  "relatedIds": []
+}
