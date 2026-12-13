@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "subject": "See every word of a phone call, free for some people",
+  "preheader": "Who qualifies for the federally funded service, plus two CapTel models you can buy",
+  "featured": {
+    "slug": "captioned-phones-free-program-and-buying-options",
+    "teaser": "How a phone puts a caller's words on a screen"
+  },
+  "recent": [
+    {
+      "slug": "heated-throws-wearable-blankets-auto-shut-off",
+      "teaser": "The heated blanket detail to check before gifting one"
+    },
+    {
+      "slug": "handheld-shower-pause-button-seated-rinsing",
+      "teaser": "A shower button that makes seated rinsing easier"
+    },
+    {
+      "slug": "jitterbug-flip3-vs-smart5-phones-fees",
+      "teaser": "The monthly fee behind two simple Jitterbug phones"
+    },
+    {
+      "slug": "bluetooth-trackers-for-keys-wallets-glasses",
+      "teaser": "Why a key tracker must match your parent's phone"
+    }
+  ],
+  "poll": {
+    "question": "How do you handle phone calls when you can't hear well?",
+    "options": [
+      "Ask people to repeat",
+      "Let them go to voicemail",
+      "Use captions or a special phone",
+      "Hearing is fine for calls"
+    ]
+  }
+}
