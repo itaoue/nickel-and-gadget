@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "subject": "The bed rail warning to read before you spend $65",
+  "preheader": "Three rails run $64.95 to $109.10, but the FDA warning matters more than price.",
+  "featured": {
+    "slug": "bed-assist-rails-safety-warnings-explained",
+    "teaser": "A steadier way out of bed, and the warning to read first"
+  },
+  "recent": [
+    {
+      "slug": "jitterbug-flip-or-smartphone-real-monthly-cost",
+      "teaser": "Two easy phones from Lively and the monthly bill behind them"
+    },
+    {
+      "slug": "jar-openers-for-stiff-hands-compared",
+      "teaser": "Three jar openers for stiff hands and what each can't open"
+    },
+    {
+      "slug": "jitterbug-flip-or-smart-easy-phone-fees",
+      "teaser": "Flip3 or Smart5: the monthly fees to check first"
+    },
+    {
+      "slug": "indoor-cameras-check-on-parent-no-monthly-fee",
+      "teaser": "Checking on a parent by camera without another monthly bill"
+    }
+  ],
+  "poll": {
+    "question": "How do you get steady when getting out of bed?",
+    "options": [
+      "I use a rail or handle",
+      "I push off the mattress",
+      "I use a nearby chair or furniture",
+      "I haven't needed any help"
+    ]
+  }
+}
