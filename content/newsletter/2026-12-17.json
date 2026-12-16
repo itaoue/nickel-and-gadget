@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-17",
+  "subject": "The phone that shows every word a caller says, free for some",
+  "preheader": "Who qualifies for the federally funded service, plus two CapTel models you can buy yourself",
+  "featured": {
+    "slug": "captioned-phones-free-program-and-buying-options",
+    "teaser": "Who can get a captioned phone at no cost"
+  },
+  "recent": [
+    {
+      "slug": "captioned-and-amplified-phones-for-hearing-loss",
+      "teaser": "Captioned or amplified: which phone fits your hearing"
+    },
+    {
+      "slug": "slip-on-ice-cleats-for-winter-walks",
+      "teaser": "Slip-on grips for the mailbox walk and the driveway"
+    },
+    {
+      "slug": "indoor-cameras-checking-on-parent-without-fees",
+      "teaser": "Checking on Mom or Dad without a monthly fee"
+    },
+    {
+      "slug": "heated-throws-wearable-blankets-auto-shut-off",
+      "teaser": "The auto shut-off detail to check on a heated throw"
+    }
+  ],
+  "poll": {
+    "question": "How do you handle phone calls when you can't hear well?",
+    "options": [
+      "Ask people to repeat",
+      "Let calls go to voicemail",
+      "Use captions or a special phone",
+      "Hearing is fine for calls"
+    ]
+  }
+}
