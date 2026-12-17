@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-18",
+  "subject": "The easy phone for Mom or Dad has a bill to check",
+  "preheader": "Two simple Lively phones, and where most of the money goes over time",
+  "featured": {
+    "slug": "jitterbug-flip-or-smartphone-real-monthly-cost",
+    "teaser": "Jitterbug Flip2 or Smart5, and what the plan costs"
+  },
+  "recent": [
+    {
+      "slug": "jar-openers-for-arthritic-hands-electric-vs-manual",
+      "teaser": "Two ways to open a stubborn jar with sore hands"
+    },
+    {
+      "slug": "handheld-shower-heads-pause-seated-bathing",
+      "teaser": "The shower head swap that makes sitting to bathe easier"
+    },
+    {
+      "slug": "large-grip-stylus-pens-for-stiff-fingers",
+      "teaser": "What to check before buying a stylus for stiff fingers"
+    },
+    {
+      "slug": "bed-assist-rails-safety-warnings-explained",
+      "teaser": "The FDA warning to read before buying a bed rail"
+    }
+  ],
+  "poll": {
+    "question": "Which kind of phone do you prefer for everyday calls?",
+    "options": [
+      "Flip phone with real buttons",
+      "Simple touchscreen smartphone",
+      "Whatever my family picked",
+      "Not sure"
+    ]
+  }
+}
