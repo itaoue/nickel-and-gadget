@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-20",
+  "subject": "Phone calls sounding muffled? A louder phone costs once",
+  "preheader": "Two big-button models, plain prices, and the one catch with your phone line",
+  "featured": {
+    "slug": "amplified-big-button-landline-phones-hearing-loss",
+    "teaser": "Why a louder phone may not sound as loud at your house"
+  },
+  "recent": [
+    {
+      "slug": "heated-throws-for-parents-sunbeam-picks",
+      "teaser": "What to check before buying a heated throw for a parent"
+    },
+    {
+      "slug": "jar-openers-for-stiff-hands-manual-vs-electric",
+      "teaser": "Twist opener or battery one for a stubborn jar lid"
+    },
+    {
+      "slug": "jar-openers-for-arthritic-hands-electric-vs-manual",
+      "teaser": "The one-button jar opener and what it needs to run"
+    },
+    {
+      "slug": "handheld-shower-heads-pause-seated-bathing",
+      "teaser": "The shower head swap that makes seated bathing easier"
+    }
+  ],
+  "poll": {
+    "question": "How well can you hear phone calls on your home phone?",
+    "options": [
+      "Clearly, no trouble",
+      "Sometimes I ask people to repeat",
+      "Often struggle to hear",
+      "I rarely use a home phone"
+    ]
+  }
+}
