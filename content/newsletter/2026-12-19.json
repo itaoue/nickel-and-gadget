@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-19",
+  "subject": "Before you put a camera in Mom's living room, read this",
+  "preheader": "The privacy talk and the subscription terms to settle before you plug anything in",
+  "featured": {
+    "slug": "indoor-check-in-cameras-parent-living-alone",
+    "teaser": "Checking on a parent from afar: privacy, fees and models"
+  },
+  "recent": [
+    {
+      "slug": "heated-throws-for-parents-who-run-cold",
+      "teaser": "The auto-off timer to check before buying a heated throw"
+    },
+    {
+      "slug": "jitterbug-flip-phone-or-smartphone-senior-plans",
+      "teaser": "The fees that sit on top of a Jitterbug plan price"
+    },
+    {
+      "slug": "captioned-and-amplified-phones-for-hearing-loss",
+      "teaser": "Louder voices or words on a screen: which phone fits"
+    },
+    {
+      "slug": "slip-on-ice-cleats-for-winter-walks",
+      "teaser": "Slip-on grips for the mailbox walk, and what they can't do"
+    }
+  ],
+  "poll": {
+    "question": "How do you and your family stay in touch between visits?",
+    "options": [
+      "Daily phone calls",
+      "Texts or video chats",
+      "Check in when we can",
+      "Not sure"
+    ]
+  }
+}
