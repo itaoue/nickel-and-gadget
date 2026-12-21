@@ -2,12 +2,14 @@ name: Daily articles and newsletter
 # Writes the day's gadget guides with Claude (tools/write_articles.py), commits them (the push redeploys Railway), then builds
 # tomorrow's daily email and creates it as a BigMailer draft with no recipients (lists are picked in BigMailer).
 # GitHub's cron can be delayed or skipped, so it fires at several times; --daily / --skip-if-exists make later runs no-ops.
+# PAUSED 2026-12-20: the schedule is commented out, so nothing runs by itself (no new guides, no new daily email).
+# To resume, uncomment the four lines below. "Run workflow" by hand still works meanwhile.
 on:
-  schedule:
-    - cron: "20 16 * * *"   # 09:20 Pacific (daylight time)
-    - cron: "20 18 * * *"
-    - cron: "20 20 * * *"
-    - cron: "20 23 * * *"
+  # schedule:
+  #   - cron: "20 16 * * *"   # 09:20 Pacific (daylight time)
+  #   - cron: "20 18 * * *"
+  #   - cron: "20 20 * * *"
+  #   - cron: "20 23 * * *"
   workflow_dispatch:
     inputs:
       count:
