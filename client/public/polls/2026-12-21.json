@@ -1,0 +1,11 @@
+{
+ "campaign": "2026-12-21",
+ "question": "How confident are you that you'd wake up if a smoke alarm sounded at night?",
+ "options": [
+  "Very confident",
+  "Somewhat confident",
+  "Not very confident",
+  "Not sure"
+ ],
+ "lead": "bed-shakers-smoke-alarm-alerts-hard-of-hearing"
+}

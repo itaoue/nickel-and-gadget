@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-21",
+  "subject": "Could you sleep through your smoke alarm?",
+  "preheader": "Older adults face about 3.5 times the fire risk. Here is what can help you wake.",
+  "featured": {
+    "slug": "bed-shakers-smoke-alarm-alerts-hard-of-hearing",
+    "teaser": "What a bed shaker does and what it doesn't"
+  },
+  "recent": [
+    {
+      "slug": "big-button-flip-phones-seniors-monthly-cost",
+      "teaser": "Why the phone plan matters as much as the flip phone"
+    },
+    {
+      "slug": "heated-throws-favorite-chair-safe-gift-guide",
+      "teaser": "The auto shut-off check before gifting a heated throw"
+    },
+    {
+      "slug": "indoor-check-in-cameras-parent-living-alone",
+      "teaser": "Camera fees and privacy talks to settle with a parent"
+    },
+    {
+      "slug": "heated-throws-for-parents-who-run-cold",
+      "teaser": "The timer length that suits a lap throw best"
+    }
+  ],
+  "poll": {
+    "question": "How confident are you that you'd wake up if a smoke alarm sounded at night?",
+    "options": [
+      "Very confident",
+      "Somewhat confident",
+      "Not very confident",
+      "Not sure"
+    ]
+  }
+}
